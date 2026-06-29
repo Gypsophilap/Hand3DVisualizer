@@ -191,7 +191,7 @@ while not window_closed:
 
 ## 技术栈
 
-- **Python 3.x**
+- **Python 3.9.13**
 - **OpenCV** — 摄像头采集与图像处理
 - **MediaPipe** — 手部 21 关键点实时检测
 - **GLFW + PyOpenGL** — 3D 窗口与渲染
